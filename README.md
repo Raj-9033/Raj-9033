@@ -13,7 +13,7 @@ I care about the parts of software that have to keep working: transactions, retr
 
 ### Featured project
 
-**[DurableQ](https://github.com/Raj-9033/durableq)**: durable background jobs and DAG workflows on plain PostgreSQL, no Redis or Kafka.
+**[DurableQ](https://github.com/Raj-9033/durableq)** ([live demo](https://durableq.vercel.app)): durable background jobs and DAG workflows on plain PostgreSQL, no Redis or Kafka.
 
 - `FOR UPDATE SKIP LOCKED` claims, leases with heartbeats, fencing tokens, idempotency keys, full-jitter retries, dead-letter queue, token-bucket rate budgets for LLM APIs, cron and idempotent backfills
 - **2,199 jobs/sec** at 9.8 ms p95 claim latency with 4 workers (k6), and **0 lost jobs** while workers were `SIGKILL`ed 28 times in a chaos test; every number is reproducible from a script in the repo
