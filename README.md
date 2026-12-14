@@ -1,49 +1,35 @@
-<h1 align="center">Hi 👋, I'm Raj Choudhary</h1>
-<h3 align="center">Data Analyst | Python & SQL Enthusiast | Data Visualization Expert</h3>
+## Hi, I'm Raj 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=raj-9033&label=Profile%20views&color=0e75b6&style=flat" alt="raj-9033" /> </p>
+Software Development Engineer I at **SatSure** in Bengaluru. I build **Python/FastAPI** backends, **Apache Airflow** data pipelines on **AWS EKS**, and **React / React Native** apps for geospatial and agri-insurance platforms.
 
----
+I care about the parts of software that have to keep working: transactions, retries, idempotency, and data you can trust.
 
-- 🌱 I’m currently enhancing my skills in **Apache Spark, ETL Tools, AWS**.
+### At SatSure
 
-- 💬 I’m passionate about creating insights with **Python, SQL, Power BI, Microsoft Excel, and Data Modeling**.
+- Production REST APIs with **FastAPI**, **PostgreSQL/PostGIS** and **SQLAlchemy** for four client platforms; led a **Flask → FastAPI** migration with both apps live side by side and wrote 38 of its 42 v2 endpoints.
+- **ssauth**, a shared auth library (**OAuth2/OIDC + PKCE**, JWT/JWKS, session revocation) that cut a deactivated user's access window from 12 hours to their next request.
+- **Airflow** pipelines on **EKS**: a TTL cleanup DAG using dynamic task mapping (up to 1,000 parallel batches) and a per-village validation DAG that diffs outputs against golden datasets before client delivery.
+- **DuckDB** analytics over Hive-partitioned **Parquet** on S3, plus a streaming export that eliminated 502s on large regions.
 
-- ✉️ Reach me at **rajchoudhary9033@gmail.com**.
+### Featured project
 
-- 🔗 Explore my resume [here](https://drive.google.com/file/d/1eVVM47GKaLyNuAOB7dlo2YTHWQOWYRGG/view?usp=sharing).
+**[DurableQ](https://github.com/Raj-9033/durableq)**: durable background jobs and DAG workflows on plain PostgreSQL, no Redis or Kafka.
 
----
+- `FOR UPDATE SKIP LOCKED` claims, leases with heartbeats, fencing tokens, idempotency keys, full-jitter retries, dead-letter queue, token-bucket rate budgets for LLM APIs, cron and idempotent backfills
+- **2,199 jobs/sec** at 9.8 ms p95 claim latency with 4 workers (k6), and **0 lost jobs** while workers were `SIGKILL`ed 28 times in a chaos test; every number is reproducible from a script in the repo
+- Demo ETL: NYC taxi data → DuckDB → partitioned Parquet with data-quality gates
+- Python · FastAPI · PostgreSQL · DuckDB · React/TypeScript · Prometheus/Grafana · Docker
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/raj-choudhary-503217227/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Raj Choudhary LinkedIn" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/rajchoudhary9033" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="Raj Choudhary LeetCode" height="30" width="40" /></a>
-</p>
+Currently building **GSTPilot**, an AI agent (Claude API) that reconciles Indian GST invoices with deterministic checks and a human approval queue.
 
----
+### Tech
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/> </a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/> </a>
-<a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="40" height="40"/> </a>
-<a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/fluency/48/microsoft-excel-2019.png" alt="Excel" width="40" height="40"/> </a>
-<a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/> </a>
-<a href="https://spark.apache.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original-wordmark.svg" alt="Apache Spark" width="40" height="40"/> </a>
-<a href="https://www.microsoft.com/en-us/microsoft-365/powerpoint" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/fluency/48/microsoft-powerpoint-2019.png" alt="PowerPoint" width="40" height="40"/> </a>
-</p>
+- **Backend:** Python, FastAPI, Flask, SQLAlchemy, Alembic, Pydantic, OAuth2/OIDC, JWT
+- **Data:** Apache Airflow, DuckDB, Parquet, PostgreSQL, PostGIS, STAC
+- **Frontend:** React, React Native, TypeScript, Redux, Tailwind CSS
+- **Infra:** AWS (S3, EKS, ECR, EC2, IAM), Docker, Kubernetes, CI/CD, Prometheus, Grafana
+- **AI:** Claude API, Claude Code
 
----
+### Contact
 
-<h3 align="left">GitHub Stats:</h3>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=raj-9033&show_icons=true&locale=en&layout=compact" alt="Top Languages" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=raj-9033&show_icons=true&locale=en" alt="Raj Choudhary GitHub Stats" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=raj-9033&" alt="Raj Choudhary Streak Stats" /></p>
-
----
-
-<h3 align="center">"Turning data into actionable insights."</h3>
+[LinkedIn](https://www.linkedin.com/in/rajchoudhary-dev/) · rajchoudhary9033@gmail.com
