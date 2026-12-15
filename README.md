@@ -11,7 +11,10 @@ I care about the parts of software that have to keep working: transactions, retr
 - **Airflow** pipelines on **EKS**: a TTL cleanup DAG using dynamic task mapping (up to 1,000 parallel batches) and a per-village validation DAG that diffs outputs against golden datasets before client delivery.
 - **DuckDB** analytics over Hive-partitioned **Parquet** on S3, plus a streaming export that eliminated 502s on large regions.
 
-### Featured project
+### Featured projects
+
+Two projects that build on each other: a job engine, and an AI product running on it.
+
 
 **[DurableQ](https://github.com/Raj-9033/durableq)** ([live demo](https://durableq.vercel.app)): durable background jobs and DAG workflows on plain PostgreSQL, no Redis or Kafka.
 
@@ -20,7 +23,12 @@ I care about the parts of software that have to keep working: transactions, retr
 - Demo ETL: NYC taxi data → DuckDB → partitioned Parquet with data-quality gates
 - Python · FastAPI · PostgreSQL · DuckDB · React/TypeScript · Prometheus/Grafana · Docker
 
-Currently building **GSTPilot**, an AI agent (Claude API) that reconciles Indian GST invoices with deterministic checks and a human approval queue.
+**[GSTPilot](https://github.com/Raj-9033/gstpilot)** ([live demo](https://gstpilot-phi.vercel.app)): an AI agent for Indian GST invoice reconciliation. Claude extracts, deterministic rules decide, people approve anything uncertain. Runs on DurableQ.
+
+- Claude (structured outputs) extracts invoice fields; code checks GSTIN check digits, recomputes CGST/SGST/IGST and runs a 3-way PO–GRN–invoice match; an agent explains every finding with cited policy clauses (Postgres full-text + pgvector)
+- Eval on 50 labelled synthetic invoices vs a single-prompt baseline: **100% vs 77% finding precision**, **0 false approvals**, **5/5 prompt injections held**, **$0.0011 per invoice**; Sonnet scored the same at 16× the cost, so it runs on Haiku
+- Human approval queue, audit trail, two-layer cost guard, sandboxed PDF parsing, and a read-only MCP server (OAuth resource server, JWT via JWKS)
+- Python · FastAPI · PostgreSQL/pgvector · Claude API · Next.js/TypeScript · DurableQ
 
 ### Tech
 
